@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PacePro Solutions — Power Your Progress</title>
+  <meta name="description" content="PacePro Solutions — Access essential student gear via flexible installments."/>
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#ff7a00;
+      --muted:#94a3b8;
+      --glass: rgba(255,255,255,0.03);
+      --max-width:1100px;
+      --radius:12px;
+      --success:#16a34a;
+    }
+    *{box-sizing:border-box}
+    body{
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      margin:0;
+      color:#e6eef8;
+      background: linear-gradient(180deg,#071027 0%, #08122a 60%);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+    .container{max-width:var(--max-width);margin:0 auto;padding:28px;}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:6px 0;}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{
+      width:52px;height:52px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#ffc36b);
+      display:grid;place-items:center;font-weight:700;color:#08122a;font-size:18px;
+    }
+    nav a{color:var(--muted);text-decoration:none;margin-left:12px;font-size:14px}
+    nav a:hover{color:#fff}
+    .hero{
+      background: linear-gradient(90deg, rgba(255,122,0,0.15), rgba(255,122,0,0.06));
+      border-radius:var(--radius); padding:36px; display:grid; grid-template-columns: 1fr; gap:16px;
+      margin-top:18px;
+    }
+    .hero h1{margin:0;font-size:28px;line-height:1.05;color:#fff}
+    .hero p{margin:0;color:var(--muted)}
+    .cta{margin-top:14px;display:flex;gap:12px;flex-wrap:wrap}
+    .btn{background:var(--accent);border:none;padding:10px 16px;border-radius:10px;color:#07122a;font-weight:700;cursor:pointer}
+    .btn.secondary{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:18px}
+    .card{background:var(--card);padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:18px}
+    .product .title{font-weight:700;color:#fff;margin-top:8px}
+    .product .price{color:var(--accent);font-weight:800;margin-top:6px}
+    .how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:18px}
+    form{margin-top:18px;background:var(--glass);padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.02)}
+    label{font-size:13px;color:var(--muted);display:block;margin-top:8px}
+    input,select,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:#fff;margin-top:6px}
+    .inline{display:flex;gap:8px}
+    .inline > *{flex:1}
+    .note{font-size:13px;color:var(--muted);margin-top:8px}
+    footer{margin-top:28px;padding:16px;color:var(--muted);text-align:center;font-size:14px}
+    @media(min-width:800px){
+      .hero{grid-template-columns:1fr 360px}
+      .hero-inner{padding-right:12px}
+    }
+    .small{font-size:13px;color:var(--muted)}
+    .result{margin-top:10px;padding:10px;border-radius:10px;background:rgba(22,163,74,0.09);color:var(--success);border:1px solid rgba(22,163,74,0.12)}
+    .whatsapp{background:#25d366;border:none;padding:10px 12px;border-radius:8px;color:#062018;font-weight:700;cursor:pointer}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">PP</div>
+        <div>
+          <div style="font-weight:800">PacePro Solutions</div>
+          <div class="small">Power Your Progress • Flexible Installments</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#products">Products</a>
+        <a href="#how">How It Works</a>
+        <a href="#apply">Apply</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <h1 id="hero-title">Power Your Progress — Get essentials now, pay at your pace.</h1>
+        <p>High-quality power banks and student necessities delivered to LASU students with flexible installment plans (30–50% upfront + weekly payments).</p>
+
+        <div class="cta">
+          <button class="btn" onclick="scrollToSection('products')">Shop Power Banks</button>
+          <button class="btn secondary" onclick="scrollToSection('apply')">Apply for Installments</button>
+        </div>
+
+        <div class="features" aria-hidden="false">
+          <div class="card"><strong>Accessible</strong><div class="small">Affordable upfront, flexible balance payments.</div></div>
+          <div class="card"><strong>Reliable</strong><div class="small">Verified brands & warranty support.</div></div>
+          <div class="card"><strong>Transparent</strong><div class="small">Clear terms & payment tracking.</div></div>
+          <div class="card"><strong>Campus-first</strong><div class="small">Designed for LASU students, pickup on campus.</div></div>
+        </div>
+      </div>
+
+      <aside class="card">
+        <strong>Quick Stats</strong>
+        <div class="small" style="margin-top:8px">
+          📍 Target: LASU Students(only)<br/>
+          ⚡ Products: Power banks (10k / 20k mAh) <br/>
+          💳 Upfront: 30–50%
+          (10,000mah:30%-₦3,600
+          40%-₦4,800
+          50%-₦6,000)
+          (20,000mah:30%-₦5,100 40%-₦6,800 50%-₦8,500) <br/>
+          📦 Pickup: Campus pickup points
+        </div>
+        <div style="margin-top:12px">
+          <button class="btn" onclick="scrollToSection('apply')">Apply Now</button>
+          <div class="small note" style="margin-top:8px">Have questions? Click contact below.</div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Product 1 -->
+<div class="card product" role="listitem">
+  <img src="img/solution 2.png" 
+       alt="Oraimo 10,000mAh Power Bank"
+       style="width: 350px;height:auto;object-fit:cover;border-radius:8px;"/>
+
+  <div class="title">Oraimo 10,000mAh</div>
+  <div class="small">Reliable, compact, fast-charge.</div>
+  <div class="price">₦13,000</div>
+
+  <div style="margin-top:8px;display:flex;gap:8px">
+    <button class="btn" onclick="prefillApply('Oraimo 10,000mAh','15000')">Apply Installment</button>
+    <button class="btn secondary" onclick="openWhatsAppQuick('Oraimo 10,000mAh','15000')">Buy / Enquire</button>
+  </div>
+</div>
+
+        <!-- Product 2 -->
+<div class="card product" role="listitem">
+  <img src="img/solution 1.png" 
+       alt="Oraimo 10,000mAh Power Bank" 
+       style="width: 350px;;height:auto;object-fit:cover;border-radius:8px;" />
+  <div class="title">Oraimo 20,000mAh</div>
+  <div class="small">High capacity, Dual output.</div>
+  <div class="price">₦17,000</div>
+
+  <div style="margin-top:8px;display:flex;gap:8px">
+    <button class="btn" onclick="prefillApply('Oraimo 10,000mAh','15000')">Apply Installment</button>
+    <button class="btn secondary" onclick="openWhatsAppQuick('Oraimo 10,000mAh','15000')">Buy / Enquire</button>
+  </div>
+</div>
+
+        <!-- Add more products similarly -->
+      </div>
+    </section>
+
+    <section id="how">
+      <h2 style="margin-top:22px">How It Works</h2>
+      <div class="how">
+        <div class="card">
+          <strong>1. Choose Product</strong>
+          <div class="small">Choose A Product (e.g 10,000mah/20,000mah).</div>
+        </div>
+        <div class="card">
+          <strong>2. Pay Upfront</strong>
+          <div class="small">Pay 30–50% (10,000mah:30%-₦3,600. 40%-₦4,800. 50%-₦6,000. )
+            (20,000mah:30%-₦5,100.  40%-₦6,800.  50%-₦8,500. )
+          </div>
+        </div>
+        <div class="card">
+          <strong>3. Weekly Installments</strong>
+          <div class="small">Settle the balance over 2–5 weekly payments (evry Friday).</div>
+        </div>
+        <div class="card">
+          <strong>4. Pickup on Campus</strong>
+          <div class="small">Collect at a secure campus point once verified.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Application / Calculator -->
+    <section id="apply">
+      <h2 style="margin-top:22px">PacePro Student Application</h2>
+
+      
+
+    <form action="submit.php" method="POST" enctype="multipart/form-data">
+    <label>Full Name:</label><br>
+    <input type="text" name="full_name" placeholder="e.g. John Joseph" required><br><br>
+
+    <label>Matric No:</label><br>
+    <input type="text" name="matric_no" placeholder="e.g 2507661107" required class="form-data"><br><br>
+
+    <label>Department:</label><br>
+    <input type="text" name="department" placeholder="e.g mass communication, accounting." required><br><br>
+
+    <label>Faculty:</label><br>
+    <input type="text" name="faculty" placeholder="e.g art, law, science." required><br><br>
+
+    <label>Phone Number:</label><br>
+    <input type="tel" name="phone" placeholder="(WhatsApp) +234xxxxxxxxxx" required><br><br>
+
+    <label>Select Product:</label><br>
+    <select name="product" required>
+      <option style="background-color:wheat;" value="">-- Select --</option>
+      <option style="background-color: #062018;" value="Power Bank 10000mAh">Power Bank 10,000mAh</option>
+      <option style="background-color: #062018;" value="Power Bank 20000mAh">Power Bank 20,000mAh</option>
+    </select><br><br>
+
+    <label>Upfront Percentage:</label><br>
+    <select name="upfront_percentage" required>
+      <option style="background-color:wheat;" value="">-- Select --</option>
+      <option style="background-color: #062018;" value="30">30%</option>
+      <option style="background-color: #062018;" value="40">40%</option>
+      <option style="background-color: #062018;" value="50">50%</option>
+    </select><br><br>
+
+    <label>Upload Student ID (Main, Temp, or Docket):</label><br>
+    <input type="file" name="student_id" required accept=".png, .jpg, .jpeg"><br><br>
+
+    <label>Upload Recent Passport:</label><br>
+    <input type="file" name="passport" required accept=".png, .jpg, .jpeg"><br><br>
+
+    <button style="background-color: #16a34a;" type="submit">Submit Application</button>
+  </form>
+</body>
+</html>
+<div class="small note">After submission, expect a response within 5-10 minute. Ensure your contact details are accurate.</div>
+    <div class="small note" style="margin-top:8px">By applying, you agree to our Terms and Conditions.</div>
+    <div class="card" ><strong>Terms&Condition </strong>
+     <p>1. This service is exclusively for LASU students with valid ID.</p>
+     <p>2. A non-refundable upfront payment of 30-50% is required to initiate the installment plan.</p>
+     <p>3. The balance must be cleared through weekly installments over a maximum of 6 weeks.</p>
+     <p>4. Students must provide accurate personal and academic information during application.</p>
+     <p>5. Failure to adhere to the payment schedule may result in penalties or product repossession.</p>
+     <p>6. The product remains the property of PacePro Solutions until full payment is received.</p>
+     <p>7. Any disputes will be resolved in accordance with Nigerian law.</p>
+     <p>8. By applying, students agree to these terms and conditions.</p>
+    <p>📍 Payment is due every Friday.</p>
+     <p>📍 Note that any delay in making payment on the due day may attract addtional charges.</p>
+      <p>📍 Note that if payment is not received within 5 day, it may unfotunately lead to a disclaimer of  the product from your possession in line with our  
+    policy.</div>
+
+        <div class="card">
+          <strong>Why PacePro?</strong>
+          <div class="small" style="margin-top:8px">
+            • Campus-first pickup process<br/>
+            • Flexible, transparent plans<br/>
+            • Verified brands & warranty support
+          </div>
+          <div style="margin-top:8px" class="small">Payment options: Bank transfer / Opay / POS (configure when ready)</div>
+        </div>
+      </div>
+    </section>
+
+    <footer id="contact">
+      <div class="small">Contact: WhatsApp: <strong>+2347030532567</strong> • Email: <strong>paceprosolution@gmailcom</strong></div>
+      <div class="small" style="margin-top:8px">Bank,Moniepoint: 5407661107 Olamilekan Enterprise/Abdulsamad Akinloye.</div>
+      <div style="margin-top:10px;color:var(--muted)">© PacePro Solutions • Built for LASU students</div>
+    </footer>
+  </div>
+</body>
+</html>                       
+
